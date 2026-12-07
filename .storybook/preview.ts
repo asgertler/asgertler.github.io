@@ -1,4 +1,11 @@
 import type { Preview } from "@storybook/react-vite";
+import "@fontsource/ibm-plex-serif/400.css";
+import "@fontsource/ibm-plex-serif/700.css";
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-sans/700.css";
+import "@fontsource/ibm-plex-mono/400.css";
+import "@fontsource/ibm-plex-mono/700.css";
+import "../src/index.sass";
 
 const preview: Preview = {
   parameters: {
