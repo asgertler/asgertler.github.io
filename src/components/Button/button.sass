@@ -4,7 +4,7 @@
   border-radius: .375em
   cursor: pointer
   display: inline-block
-  font-family: Montserrat, sans-serif
+  font-family: $font-sans
   font-size: 1rem
   font-weight: bold
   padding: 1rem 1.5rem
@@ -23,26 +23,26 @@
   line-height: 0
 
 .button--primary
-  background-color: $green
-  border: 1px solid $green
-  color: $black
+  background-color: $color-accent
+  border: 1px solid $color-accent
+  color: $color-text
   &.button--outlined
     background-color: transparent
-    color: $green
+    color: $color-accent
 
 .button--secondary
-  background-color: $lightgray
-  border: 1px solid $lightgray
-  color: $darkgray
+  background-color: $color-surface
+  border: 1px solid $color-surface
+  color: $color-muted
   &.button--outlined
     background-color: transparent
-    border-color: $darkgray
-    color: $darkgray
+    border-color: $color-muted
+    color: $color-muted
 
 .button--info
   background-color: $info
   border: 1px solid $info
-  color: $white
+  color: $color-text-inverse
   &.button--outlined
     background-color: transparent
     color: $info
@@ -50,7 +50,7 @@
 .button--success
   background-color: $success
   border: 1px solid $success
-  color: $white
+  color: $color-text-inverse
   &.button--outlined
     background-color: transparent
     color: $success
@@ -58,7 +58,7 @@
 .button--caution
   background-color: $caution
   border: 1px solid $caution
-  color: $black
+  color: $color-text
   &.button--outlined
     background-color: transparent
     color: $caution
@@ -66,7 +66,7 @@
 .button--warning
   background-color: $warning
   border: 1px solid $warning
-  color: $white
+  color: $color-text-inverse
   &.button--outlined
     background-color: transparent
     color: $warning
@@ -74,7 +74,7 @@
 .button--danger
   background-color: $danger
   border: 1px solid $danger
-  color: $white
+  color: $color-text-inverse
   &.button--outlined
     background-color: transparent
     color: $danger
@@ -82,5 +82,5 @@
 .button--transparent
   background-color: transparent
   border: none
-  color: $black
+  color: $color-text
   padding: 1rem 0rem

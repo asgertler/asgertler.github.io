@@ -1,13 +1,15 @@
 @use '../../variables'
 
 #nameplate
-    font-family: Montserrat, sans-serif
+    font-family: variables.$font-serif
     display: flex
     flex-flow: row nowrap
     justify-content: center
     align-items: center
     gap: 1rem
     h1
+        font-weight: 700
+        color: variables.$color-heading
         @media (width <= variables.$mobileBreakPoint)
             display: none
         @media (width > variables.$mobileBreakPoint)
